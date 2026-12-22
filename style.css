@@ -2,7 +2,7 @@
 :root {
   --warna-utama: #0909FF;
   --warna-latar: #728FCE;
-  --warna-teks: #F5F5F5;
+  --warna-teks: #00FF00;
   --warna-garis: #0D031B;
 }
 * { box-sizing: border-box; }
