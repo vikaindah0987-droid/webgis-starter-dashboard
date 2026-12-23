@@ -1,9 +1,9 @@
 /* Warna dan ukuran dasar. Ubah di sini agar seluruh halaman ikut berubah. */
 :root {
-  --warna-utama: #0909FF;
-  --warna-latar: #151B54;
-  --warna-teks: #00FF00;
-  --warna-garis: #0D031B;
+  --warna-utama: #ffca28;
+  --warna-latar: #f3f6fb;
+  --warna-teks: #000000;
+  --warna-garis: #d5dce8;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color: var(--warna-teks); background: var(--warna-latar); line-height: 1.5; }
@@ -24,8 +24,8 @@ body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; color: 
 .legenda { margin: 0; padding: 8px 12px; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .butir { white-space: nowrap; }
 .simbol { display: inline-block; width: 12px; height: 12px; border-radius: 50%; vertical-align: -1px; }
-.simbol-isi { background: ##151B17; }
-.simbol-kota { background: #87F717; }
+.simbol-isi { background: ##fff9e8; }
+.simbol-kota { background: #000000; }
 .simbol-nol { background: #fff; border: 2px solid #7570b3; }
 .simbol-kosong { border: 2px dashed #666666; }
 .wadah-grafik { position: relative; height: 360px; }
